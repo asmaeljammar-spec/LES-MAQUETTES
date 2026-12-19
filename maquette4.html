@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+        <style type="text/css">
+            .r{  
+                border: 1px;
+                border-radius: 20px;
+                box-shadow: 6px 6px 6px 6px;
+                height: 500px;
+                padding: 30px;
+                background-color: rgb(253, 253, 245);
+            }
+          
+            .header {
+                color:black;
+                font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+                font-size: 2em;
+                font-style: italic;
+                text-align: center;
+
+            }
+             article{
+                display: flex;
+                padding-inline: 30px;
+                flex-direction: row;
+                justify-content: space-around;
+
+    }
+            .section{
+                width: 300px;
+                height: 250px;
+                border:1px solid lightgrey;
+                border-radius: 25px;
+                align-items: center;
+                text-align: center;
+                margin: 15px;
+                padding: 20px;
+                
+    }
+       
+            div.section:first-of-type{
+                background-color: rgb(159, 247, 217);
+                box-shadow: 5px 5px 4px 4px rgb(33, 192, 139);
+   
+}
+            div.section:nth-of-type(2){
+                background-color:rgb(190, 229, 253);
+                box-shadow: 5px 5px 4px 4px rgb(47, 149, 213);
+            }
+            div.section:last-of-type{
+                background-color:rgb(245, 210, 167);
+                box-shadow: 5px 5px 4px 4px rgb(238, 156, 56);
+}
+            .button{
+                background-color: rgb(13, 132, 92);
+                font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+                font-size: 18px;
+                border: rgb(13, 132, 92);
+                width: 50%;
+                height: 30%;
+                border-radius: 20px;
+                box-shadow: 3px 3px 3px 3px;
+                transition: all ;
+            }
+            .button:hover{
+                transform: translateX(5px);
+            }
+            
+
+        </style>
+ 
+<body>
+    <div class="r" >
+        
+    <div class="header">
+       <h1> Choisissez votre formule </h1>
+    </div>
+    <article>
+       <div class="section">
+
+        <h2>Essentiel</h2>
+        <h1> 49 DH </h1>
+        <P>1 séance par mois</P>
+        <button class="button" href="#">  CHOISIR </button>
+        
+       </div>
+       <div class="section">
+        <h2>Plus</h2>
+        <h1> 89 DH</h1>
+        <p> 2 séances par mois </p>
+        <button class="button" href="#"> CHOISIR</button>
+       </div>
+       <div class="section">
+        <h2>Complet</h2>
+        <h1> 149 DH</h1>
+        <p>4 séances par mois </p>
+        <button class="button" href="#"> CHOISIR </button>
+       </div>
+    </article>
+    
+    </div>
+</body>
+</html>
