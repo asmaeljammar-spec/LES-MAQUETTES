@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Menu</title>
+  <style type="text/css">
+    body {
+      margin: 0;
+      padding: 30px;
+      font-family: "Segoe UI", sans-serif;
+      background: #fafafa;
+      color: #222;
+    }
+
+    .menu {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 10px;
+    }
+
+    figure {
+      width: 275px;
+      margin: 0;
+    }
+
+    figure img {
+      display: block;
+      width: 100%;
+      height: 218px;
+      object-fit: cover;
+      object-position: center;
+      border: 1px solid #ddd;
+      border-radius: 16px;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+      opacity: 0.95;
+      filter: brightness(1);
+      transition: 0.3s;
+    }
+
+    figure img:hover {
+      opacity: 1;
+      filter: brightness(1.15);
+    }
+
+    figcaption {
+      padding-top: 12px;
+    }
+
+    h3 {
+      margin: 0;
+      font-size: 17px;
+    }
+
+    p {
+      margin: 4px 0;
+      font-size: 13px;
+      color: #666;
+    }
+
+    strong {
+      font-size: 16px;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="menu">
+    <figure>
+      <img src="./photos/pizza italirenne.jpg" alt="Pizza italienne">
+      <figcaption>
+        <h3>Pizza italienne</h3>
+        <p>Tomate, mozzarella, basilic.</p>
+        <strong>75 DH</strong>
+      </figcaption>
+    </figure>
+
+    <figure>
+      <img src="./photos/Burger maison.jpg" alt="Burger maison">
+      <figcaption>
+        <h3>Burger maison</h3>
+        <p>Viande grillée et légumes frais.</p>
+        <strong>65 DH</strong>
+      </figcaption>
+    </figure>
+
+    <figure>
+      <img src="./photos/gateau chocolat.jpg" alt="Gâteau chocolat">
+      <figcaption>
+        <h3>Gâteau chocolat</h3>
+        <p>Chocolat et crème.</p>
+        <strong>35 DH</strong>
+      </figcaption>
+    </figure>
+  </div>
+
+</body>
+</html>
