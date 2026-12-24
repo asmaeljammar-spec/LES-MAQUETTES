@@ -1,0 +1,243 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Beach Tours &amp; Getaways</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css" />
+
+    <style type="text/css">
+      *{
+        margin: 0;
+        padding: 0;
+      }
+      body {
+        font-family: "Segoe UI", sans-serif;
+        background: #f3f4ee;
+        color: #1d2b2f;
+        padding: 20px;
+      }
+      a {
+        text-decoration: none;
+        color: inherit;
+      }
+      p {
+        font-size: 0.85rem;
+        line-height: 1.5;
+      }
+      .page {
+        width: 960px;
+        margin: auto;
+        padding: 20px 30px 30px;
+        background: #fff;
+        border-radius: 14px;
+      }
+      header {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        margin-bottom: 16px;
+      }
+      nav {
+        display: flex;
+        align-items: center;
+        gap: 24px;
+      }
+      .logo {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        width: 44px;
+        height: 44px;
+        border-radius: 50%;
+        background: #f5c33b;
+        color: #fff;
+        font-size: 1.6rem;
+      }
+      .btn {
+        display: inline-block;
+        padding: 11px 20px;
+        border-radius: 8px;
+        background: #1f9a9a;
+        color: #fff;
+        font-weight: 600;
+      }
+      .btn:hover {
+        transform: translateY(-2px);
+      }
+      .shadow {
+        box-shadow: 4px 4px 0 #f5ca4a;
+      }
+      .top {
+        display: flex;
+        gap: 16px;
+      }
+      .hero {
+        flex: 2;
+        min-height: 300px;
+        border-radius: 12px;
+        background:
+          radial-gradient(circle at 25% 50%, rgba(255, 255, 255, 0.95), rgba(255, 255, 255, 0.55) 45%, transparent 75%),
+          url("./photos/beach1.jpg") center / cover no-repeat;
+      }
+      .hero-text {
+        width: 420px;
+        padding: 40px 28px;
+      }
+      .hero-text p {
+        width: 300px;
+        margin: 14px 0 24px;
+      }
+      .features {
+        flex: 1;
+        display: flex;
+        flex-direction: column;
+        gap: 12px;
+      }
+      .feature {
+        flex: 1;
+        display: flex;
+        align-items: center;
+        gap: 14px;
+        padding: 12px;
+      }
+      .icon {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        width: 52px;
+        height: 52px;
+        border-radius: 10px;
+        background: #d5f1ee;
+        color: #1f9a9a;
+        font-size: 1.6rem;
+      }
+      .feature,
+      .card {
+        border-radius: 12px;
+        box-shadow: 0 4px 16px #0002;
+      }
+      .cards {
+        display: flex;
+        gap: 16px;
+        margin-top: 24px;
+      }
+      .card {
+        flex: 1;
+        padding: 12px;
+      }
+      .art {
+        height: 150px;
+        margin-bottom: 10px;
+        border-radius: 10px;
+      }
+      .art img {
+        width: 100%;
+        height: 100%;
+
+      }
+      .bottom {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        margin-top: 14px;
+      }
+      .price {
+        font-size: 1.3rem;
+        font-weight: 700;
+        color: #1f9a9a;
+      }
+    </style>
+  </head>
+  <body>
+  <div class="page">
+    <header>
+      <span class="logo"><i class="bi bi-tsunami"></i></span>
+      <nav>
+        <a href="#">Destinations</a>
+        <a href="#">Tours</a>
+        <a href="#">About</a>
+        <a href="#" class="btn">Sign In</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="top">
+        <div class="hero">
+          <div class="hero-text">
+            <h1>Discover Your Paradise: Beach Tours </h1>
+            <p>Explore sunny shores, clear water and unforgettable beach trips.</p>
+            <a href="#" class="btn shadow">Explore Now 
+                <i class="bi bi-chevron-right"></i>
+            </a>
+          </div>
+        </div>
+
+        <div class="features">
+          <div class="feature">
+            <span class="icon"><i class="bi bi-brightness-high"></i></span>
+            <div>
+              <h3>Top Destinations</h3>
+              <p>Lorem ipsum dolor sit amet.</p>
+            </div>
+          </div>
+
+          <div class="feature">
+            <span class="icon"><i class="bi bi-water"></i></span>
+            <div>
+              <h3>Various Offers</h3>
+              <p>Lorem ipsum dolor sit amet.</p>
+            </div>
+          </div>
+
+          <div class="feature">
+            <span class="icon"><i class="bi bi-tree-fill"></i></span>
+            <div>
+              <h3>Special Offers</h3>
+              <p>Lorem ipsum dolor sit amet.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="cards">
+        <article class="card">
+          <div class="art">
+            <img src="./photos/beach resort.jpg" alt="Beach Resort" />
+          </div>
+          <h3>Beach Resort</h3>
+          <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+          <div class="bottom">
+            <span class="price">$200</span>
+            <a href="#" class="btn shadow">Book Trip</a>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="art">
+            <img src="./photos/coralreef.jpg" alt="Coral Reef" />
+          </div>
+          <h3>Coral Reef</h3>
+          <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+          <div class="bottom">
+            <span class="price">$400</span>
+            <a href="#" class="btn shadow">Book Trip</a>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="art">
+            <img src="./photos/sunser cruise.jpg" alt="Sunset Cruise" />
+          </div>
+          <h3>Sunset Cruise</h3>
+          <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+          <div class="bottom">
+            <span class="price">$200</span>
+            <a href="#" class="btn shadow">Book Trip</a>
+          </div>
+        </article>
+      </section>
+    </main>
+  </div>
+</body>
+</html>
