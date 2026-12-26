@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Formulaire client</title>
+  <style type="text/css">
+    body {
+         font-family: "Times New Roman", serif;
+         background: #fff;
+         color: #000;
+        }
+    form {
+            max-width: 440px;
+            margin: 20px auto;
+            padding: 10px;
+            border: 2px solid #222;
+        }
+    fieldset {
+        border: 1px solid #999;
+        margin: 0 0 8px;
+    }
+    legend {
+        background: rgb(250, 250, 119);
+        font-weight: bolder;
+    }
+    .formulaire {
+        width: 100%;
+        border-collapse: collapse;
+    }
+    .formulaire td {
+        padding: 3px 2px;
+        vertical-align: middle;
+    }
+    .titre {
+        width: 140px;
+        font-weight: bold;
+    }
+    .boutons {
+        width: 100%;
+        margin-top: 6px;
+        text-align: center;
+        border: 0;
+    }
+  </style>
+</head>
+<body>
+  <form action="maquetteFrom2.html" method="post">
+    <fieldset>
+      <legend>Client :</legend>
+
+      <table class="formulaire">
+        <tr>
+          <td class="titre">Civilité</td>
+          <td>
+            <label><input type="radio" name="civilite" value="mademoiselle"> Mademoiselle</label>
+            <label><input type="radio" name="civilite" value="madame"> Madame</label>
+            <label><input type="radio" name="civilite" value="monsieur" checked> Monsieur</label>
+          </td>
+        </tr>
+
+        <tr>
+          <td><label class="titre" for="nom">Nom / Prenom</label></td>
+          <td><input type="text" id="nom" name="nom"></td>
+        </tr>
+
+        <tr>
+          <td><label class="titre" for="adresse">Adress</label></td>
+          <td><textarea id="adresse" name="adresse" rows="3">Rue No
+Boîte postale</textarea></td>
+        </tr>
+
+        <tr>
+          <td><label class="titre" for="localite">No postal /<br>Localité</label></td>
+          <td><input type="text" id="localite" name="localite" value="Laussanne"></td>
+        </tr>
+
+        <tr>
+          <td><label class="titre" for="pays">Pays</label></td>
+          <td>
+            <select id="pays" name="pays">
+              <option selected>Maroc</option>
+              <option>France</option>
+              <option>Suisse</option>
+              <option>Belgique</option>
+            </select>
+          </td>
+        </tr>
+
+        <tr>
+          <td class="titre">Plateforme(s)</td>
+          <td>
+            <label><input type="checkbox" name="plateforme" value="windows" checked> Windows</label>
+            <label><input type="checkbox" name="plateforme" value="macintosh" checked> Macintoch</label>
+            <label><input type="checkbox" name="plateforme" value="unix"> Unix</label>
+          </td>
+        </tr>
+
+        <tr>
+          <td><label class="titre" for="application">Application</label></td>
+          <td>
+            <select id="application" name="application" multiple size="5">
+              <option selected>Bureautique</option>
+              <option>SGBD</option>
+              <option>DAO</option>
+              <option selected>Internet</option>
+              <option>Statistiques</option>
+            </select>
+          </td>
+        </tr>
+      </table>
+    </fieldset>
+
+    <table class="boutons">
+      <tr>
+        <td>
+          <input type="submit" value="Soumettre formulaire">
+          <input type="reset" value="Effacer">
+        </td>
+      </tr>
+    </table>
+  </form>
+</body>
+</html>

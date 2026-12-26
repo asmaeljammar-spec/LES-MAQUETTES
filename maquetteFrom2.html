@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Créez votre compte MonMail (exercice)</title>
+  <style type="text/css">
+    body { 
+      font-family: Verdana, Arial, sans-serif; 
+      font-size: 14px; 
+      color: #222; 
+      background: #fff; 
+      max-width: 640px; 
+      margin: auto; 
+      padding: 16px;
+      
+    }
+      
+    header { 
+      display: flex; 
+      justify-content: space-between; 
+      background: #dceee6; 
+      padding: 10px; 
+      height: 30px;
+    }
+    img{
+        margin-top: -20px;
+    }
+    .ligne { 
+      display: flex; 
+      flex-wrap: wrap; 
+      gap: 8px; 
+      margin: 10px 0; }
+    .ligne label:first-child { width: 190px; text-align: right; }
+    .ligne span:first-child { width: 190px; text-align: right; }
+    .champ { flex: 1; min-width: 220px; }
+    .champ input:not([type="radio"]):not([type="checkbox"]) { padding: 4px; max-width: 100%; }
+     .champ select { padding: 4px; max-width: 100%; }
+    small { display: block; color: #666; }
+    .retrait { margin-left: 198px; }
+    @media (max-width: 500px) {
+      .ligne  label:first-child { width: 100%; text-align: left; }
+      .ligne span:first-child { width: 100%; text-align: left; }
+      .retrait { margin-left: 0; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <img src="../photos/logo windows.png" alt=" Not Found " height="70px" width="150px" >
+    <a href="#">Se connecter</a>
+  </header>
+
+  <h1>Créez votre compte MonMail</h1>
+  <p>Toutes les informations demandées sont requises.</p>
+
+  <form action="#" method="post">
+    <p class="retrait">Vous avez déjà un compte ? <a href="#">Se connecter</a></p>
+
+    <div class="ligne">
+      <label for="adresse">Adresse e-mail :</label>
+      <div class="champ">
+        <input type="text" id="adresse" required> @
+        <select aria-label="Domaine">
+          <option>exemple.fr</option>
+          <option>exemple.com</option>
+        </select><br>
+        <button type="button">Vérifier la disponibilité</button>
+      </div>
+    </div>
+
+    <div class="ligne">
+      <label for="mdp">Créez un mot de passe :</label>
+      <div class="champ">
+        <input type="password" id="mdp" minlength="6" required>
+        <small>6 caractères minimum. Respecte la casse.</small>
+      </div>
+    </div>
+
+    <div class="ligne">
+      <label for="mdp2">Retapez le mot de passe :</label>
+      <div class="champ"><input type="password" id="mdp2" minlength="6" required></div>
+    </div>
+
+    <div class="ligne">
+      <label for="secours">Adresse de messagerie de secours :</label>
+      <div class="champ">
+        <input type="email" id="secours">
+        <small><a href="#">Choisir une question de sécurité</a></small>
+      </div>
+    </div>
+
+    <div class="ligne">
+      <label for="prenom">Prénom :</label>
+      <div class="champ"><input type="text" id="prenom" required></div>
+    </div>
+
+    <div class="ligne">
+      <label for="nom">Nom :</label>
+      <div class="champ"><input type="text" id="nom" required></div>
+    </div>
+
+    <div class="ligne">
+      <label for="pays">Pays/région :</label>
+      <div class="champ">
+        <select id="pays">
+          <option>France</option>
+          <option>Maroc</option>
+          <option>Belgique</option>
+          <option>Canada</option>
+        </select>
+      </div>
+    </div>
+
+    <div class="ligne">
+      <label for="cp">Code postal :</label>
+      <div class="champ"><input type="text" id="cp"></div>
+    </div>
+
+    <hr>
+
+    <div class="ligne">
+      <span>Sexe :</span>
+      <div class="champ">
+        <label><input type="radio" name="sexe" value="M" required> Masculin</label>
+        <label><input type="radio" name="sexe" value="F"> Féminin</label>
+      </div>
+    </div>
+
+    <div class="ligne">
+      <label for="annee">Année de naissance :</label>
+      <div class="champ"><input type="number" id="annee" min="1900" max="2026" placeholder="Exemple : 1990"></div>
+    </div>
+
+    <div class="ligne">
+      <label for="code">Code de vérification :</label>
+      <div class="champ">
+        <p><em>[Image CAPTCHA]</em> <a href="#">Nouveau</a> | <a href="#">Fichier audio</a> | <a href="#">Aide</a></p>
+        <input type="text" id="code">
+      </div>
+    </div>
+
+    <p class="retrait">
+      <label><input type="checkbox"> M’envoyer des offres promotionnelles et des invitations à des enquêtes.</label>
+    </p>
+
+    <p>En cliquant sur <strong>J’accepte</strong>, vous acceptez les <a href="#">conditions d’utilisation</a> et la <a href="#">déclaration de confidentialité</a>.</p>
+
+    <p class="retrait"><button type="submit">J’accepte</button></p>
+  </form>
+</body>
+</html>
