@@ -11,6 +11,7 @@
         font-family: Arial, sans-serif; 
         color: #223; 
         background: #f6f5f4; 
+        
     }
     .box { 
       width: 100%;
@@ -18,9 +19,13 @@
       margin: auto; 
       border: 1px solid #bbc; 
       background: #f4f4f8;
-      border-collapse: collapse;
+      
+      
      }
-    .box tbody tr td { padding: 0; }
+    .box  > tbody > tr > td { padding: 0; }
+    .box > tbody > tr > td > header{ margin: 10px;}
+    .box > tbody > tr > td > form{ margin: 10px;}
+    .box > tbody > tr > td > footer { margin: 10px; }
     header {
          background: #f59ffd; 
          padding: 18px; }
@@ -37,21 +42,22 @@
       width: 100%;
       border-spacing: 0;
     }
-    .fields td { padding: 0 10px 12px 0; }
-    .fields td:first-child { width: 200px; }
-    .fields label { 
-      display: block;
+    .fields > td { padding: 0 10px 12px 0; }
+    .fields > td:first-child { width: 200px; }
+    .fields >label { 
+        display: block;
         text-align: right;
      }
-    .fields input { 
-      width: 100%;
+    .fields >input { 
+        width: 100%;
         min-width: 180px; 
         height: 28px; 
         box-sizing: border-box;
      }
     button { 
         display: block; 
-        margin-left: 210px; 
+        margin-left: 300px;
+        margin-top: 20px; 
         padding: 8px 18px; 
         font-weight: bold;
      }
@@ -64,7 +70,7 @@
   </style>
 </head>
 <body>
-  <table class="box">
+  <table class="box" cellspacing="3">
     <tr>
       <td>
         <header>
@@ -80,18 +86,18 @@
           <table class="fields">
             <tr>
                 <td><label for="slider">Slider</label></td>
-                <td><input type="range" id="slider" name="slider" min="0" max="100" value="0"></td></tr>
+                <td><input type="range" id="slider" name="slider" min="0" max="100" value="0" style="width: 170px;"></td></tr>
             <tr>
                 <td><label for="number">Numeric spinner</label></td>
                 <td><input type="number" id="number" name="number" value="80"></td>
             </tr>
             <tr>
                 <td><label for="date">Date picker</label></td>
-                <td><input type="date" id="date" name="date" value="2010-10-05"></td>
+                <td><input type="date" id="date" name="date" value="2010-10-05" style="width: 165px;"></td>
             </tr>
             <tr>
                 <td><label for="color">Color picker</label></td>
-                <td><input type="color" id="color" name="color" value="#ff0000"></td>
+                <td><input type="color" id="color" name="color" value="#ff0000" style="width: 170px;"></td>
             </tr>
             <tr>
                 <td><label for="text">Text field with placeholder</label></td>
