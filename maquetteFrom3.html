@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>HTML5 form exercise</title>
+  <style type="text/css">
+    body { 
+        margin: 0; 
+        padding: 20px; 
+        font-family: Arial, sans-serif; 
+        color: #223; 
+        background: #f6f5f4; 
+    }
+    .box { 
+      width: 100%;
+      max-width: 520px; 
+      margin: auto; 
+      border: 1px solid #bbc; 
+      background: #f4f4f8;
+      border-collapse: collapse;
+     }
+    .box tbody tr td { padding: 0; }
+    header {
+         background: #f59ffd; 
+         padding: 18px; }
+    h1 { 
+        margin: 0; 
+        font-size: 26px; 
+    }
+    header p { 
+        margin: 4px 0 0; 
+        font-size: 13px;
+     }
+    form { padding: 18px; }
+    .fields {
+      width: 100%;
+      border-spacing: 0;
+    }
+    .fields td { padding: 0 10px 12px 0; }
+    .fields td:first-child { width: 200px; }
+    .fields label { 
+      display: block;
+        text-align: right;
+     }
+    .fields input { 
+      width: 100%;
+        min-width: 180px; 
+        height: 28px; 
+        box-sizing: border-box;
+     }
+    button { 
+        display: block; 
+        margin-left: 210px; 
+        padding: 8px 18px; 
+        font-weight: bold;
+     }
+    footer { 
+        background: #ddd; 
+        padding: 14px 18px; 
+        font-size: 12px; 
+        text-align: right;
+     }
+  </style>
+</head>
+<body>
+  <table class="box">
+    <tr>
+      <td>
+        <header>
+          <h1>HTML5 form fields</h1>
+          <p>Built with HTML and CSS only.</p>
+        </header>
+      </td>
+    </tr>
+    <tr>
+      <td>
+        <form action="#" method="post">
+           
+          <table class="fields">
+            <tr>
+                <td><label for="slider">Slider</label></td>
+                <td><input type="range" id="slider" name="slider" min="0" max="100" value="0"></td></tr>
+            <tr>
+                <td><label for="number">Numeric spinner</label></td>
+                <td><input type="number" id="number" name="number" value="80"></td>
+            </tr>
+            <tr>
+                <td><label for="date">Date picker</label></td>
+                <td><input type="date" id="date" name="date" value="2010-10-05"></td>
+            </tr>
+            <tr>
+                <td><label for="color">Color picker</label></td>
+                <td><input type="color" id="color" name="color" value="#ff0000"></td>
+            </tr>
+            <tr>
+                <td><label for="text">Text field with placeholder</label></td>
+                <td><input type="text" id="text" name="text" placeholder="Insert your text here"></td>
+            </tr>
+            <tr>
+                <td><label for="url">URL field</label></td>
+                <td><input type="url" id="url" name="url" placeholder="https://example.com/"></td>
+            </tr>
+            <tr>
+                <td><label for="email">Email field</label></td>
+                <td><input type="email" id="email" name="email" placeholder="contact@example.com"></td>
+            </tr>
+          </table>
+          <button type="submit">Submit form</button>
+        </form>
+      </td>
+    </tr>
+    <tr><td><footer>HTML5 forms exercise</footer></td></tr>
+  </table>
+</body>
+</html>
